@@ -697,6 +697,19 @@
       "source": "commissioner"
     },
     {
+      "id": "pick-eyal-israel-13",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "eyal-israel",
+      "week": 13,
+      "teamId": "DEN",
+      "gameId": "2026-w13-MIA-at-DEN",
+      "submittedAt": "2026-12-05T02:57:00.000Z",
+      "updatedAt": "2026-12-05T02:57:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
       "id": "pick-aaron-harkov-7",
       "leagueId": "demo-league",
       "seasonId": "demo-2026",
@@ -775,6 +788,19 @@
       "source": "commissioner"
     },
     {
+      "id": "pick-aaron-harkov-13",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "aaron-harkov",
+      "week": 13,
+      "teamId": "CHI",
+      "gameId": "2026-w13-JAX-at-CHI",
+      "submittedAt": "2026-12-05T02:57:00.000Z",
+      "updatedAt": "2026-12-05T02:57:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
       "id": "pick-robin-herman-7",
       "leagueId": "demo-league",
       "seasonId": "demo-2026",
@@ -849,6 +875,19 @@
       "gameId": "2026-w12-PHI-at-DAL",
       "submittedAt": "2026-11-25T14:53:00.000Z",
       "updatedAt": "2026-11-25T14:53:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
+      "id": "pick-robin-herman-13",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "robin-herman",
+      "week": 13,
+      "teamId": "DEN",
+      "gameId": "2026-w13-MIA-at-DEN",
+      "submittedAt": "2026-12-05T02:57:00.000Z",
+      "updatedAt": "2026-12-05T02:57:00.000Z",
       "version": 1,
       "source": "commissioner"
     },
@@ -1087,6 +1126,19 @@
       "source": "commissioner"
     },
     {
+      "id": "pick-orit-israel-13",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "orit-israel",
+      "week": 13,
+      "teamId": "GB",
+      "gameId": "2026-w13-GB-at-NO",
+      "submittedAt": "2026-12-05T02:57:00.000Z",
+      "updatedAt": "2026-12-05T02:57:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
       "id": "pick-eli-harkov-7",
       "leagueId": "demo-league",
       "seasonId": "demo-2026",
@@ -1165,6 +1217,19 @@
       "source": "commissioner"
     },
     {
+      "id": "pick-eli-harkov-13",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "eli-harkov",
+      "week": 13,
+      "teamId": "DET",
+      "gameId": "2026-w13-DET-at-ATL",
+      "submittedAt": "2026-12-05T02:57:00.000Z",
+      "updatedAt": "2026-12-05T02:57:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
       "id": "pick-jordan-harkov-7",
       "leagueId": "demo-league",
       "seasonId": "demo-2026",
@@ -1239,6 +1304,19 @@
       "gameId": "2026-w12-NYJ-at-MIA",
       "submittedAt": "2026-11-25T00:57:00.000Z",
       "updatedAt": "2026-11-25T00:57:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
+      "id": "pick-jordan-harkov-13",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "jordan-harkov",
+      "week": 13,
+      "teamId": "CHI",
+      "gameId": "2026-w13-JAX-at-CHI",
+      "submittedAt": "2026-12-05T02:57:00.000Z",
+      "updatedAt": "2026-12-05T02:57:00.000Z",
       "version": 1,
       "source": "commissioner"
     },
