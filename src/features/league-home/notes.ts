@@ -161,29 +161,28 @@ const WEEK_12_PICKS: LeagueNote = {
 }
 
 /**
- * Week 13: the week 12 recap plus a look at week 13. Posts early, once every
- * week 12 pick has a result, since nobody picked the Sunday and Monday night
- * games. Scores, records and the Pittsburgh box score checked against ESPN;
- * it names no week 13 picks.
+ * Week 13, after the lock. It names every pick, so it replaced the week 12
+ * recap only once the picks were in (the commissioner entered them late, after
+ * the Thursday lock, and ruled that they count). Records and kickoffs checked
+ * against the ESPN scoreboard.
  */
-const WEEK_13: LeagueNote = {
+const WEEK_13_PICKS: LeagueNote = {
   heading: 'Word from the commissioner',
-  postEarly: true,
   lines: [
-    'Week 12 is in the books, and the crow needed a third chair. This one has a nameplate on it. It says “Commissioner.”',
-    'Yes, I’m out. The 3–7 Eagles beat the Cowboys 39–38 on Thanksgiving. One point. I was on my last life, and now I’m on the sidelines with Eden and Tzvi. Eden, my own daughter, has saved me a seat. Tzvi has saved me a plate.',
-    'Now, who’s responsible? We have two suspects. Suspect number one: Eyal. It turns out Eyal is in another football league, where he had the Cowboys winning by 8.5. Once it was clear Dallas wasn’t going to cover, Eyal decided he’d rather they just lose. They did, by one, with his baby sister on her last life. No pity. No apology. Back in Week 8 I told you that you can trust Eyal to remember, just not to root for you. I stand by it. I just didn’t expect to be the one proving it.',
-    'Suspect number two: Robin. Robin and I share a condition: if we watch our team, our team loses. On Thanksgiving, Robin was at her in-laws’, the game was on, and Robin watched. Robin, I understand. It was a holiday, and you were being polite. Politeness cost me my spot in this league and you a life. So was it Robin’s jinx or Eyal’s willpower? The crow says it doesn’t matter. Either way, I’m out, and Robin is on her last life. Robin, my advice going forward: try your best to only watch games with a team your dad is rooting for. 😉',
-    'Thanksgiving wasn’t done with us. On Friday, Eli had the TV and the leftovers all to himself, and he got to watch the Broncos score five points. Five. A safety and a field goal. And the Steelers did it without Aaron Rodgers. Mason Rudolph started, threw the ball fifteen times, and mostly watched his defense do the work: T.J. Watt scored on a fumble recovery, Jalen Ramsey took an interception back for another, and Pittsburgh won 27–5. Remember, the week before, the Steelers had Rodgers and lost to the 2–7 Eagles, which is what knocked Tzvi out. So maybe that’s why they won. Pittsburgh has learned it doesn’t need its Aaron. The Harkovs are keeping theirs. Eli survives, but he’s on his last life now. Eli, next time let someone else hold the remote. Maybe it’s the watching.',
-    'Everybody else won. Michele’s Jaguars, picked for JJ, beat the Titans 37–20, so Jordan’s birthday present arrived on time, and Steve, who landed on the same team, gets to say thank you. Jordan’s own Jets won 23–12 at Miami. Happy belated birthday, Jordan.',
-    'Orit went with her head, not her heart, and her head was right. The Giants beat the Colts 34–30. The horses did not come back to haunt her. Orit, you can go back to picking with your heart now. Or don’t. Apparently both work.',
-    'Karin and Aaron’s Texans needed overtime to beat Baltimore 26–23. That makes Karin six for six. Steve, Michele and Jordan? Also six for six. That’s four perfect records this season, three of them Harkovs, and one Israel. Karin, is there something you’d like to tell us? I’ve suspected a Harkov group chat for weeks. Now I’m wondering who else is in it. Aaron survives on his last life again. And Eyal’s Bengals beat the Saints 19–9, so the man who rooted his sister out of the league moves on. Of course he does.',
-    'The official count: nine still alive. Four still have two lives: Karin, Steve, Michele and Jordan. Five are on their last life: Orit, Eyal, Aaron, Robin and Eli. On the sidelines: Eden, Tzvi and your commissioner.',
-    'And a word about the Harkovs. All five are still alive, with eight lives between them. The rest of the family has four players and five lives left. I used to joke that if any of us wanted to beat the Harkovs, I’d have to stop nudging people. Good news: I no longer have a horse in this race (sorry, Orit), so my nudges are officially neutral. Bad news: I still don’t promise any.',
-    'Week 13 is back to normal. The lock is Thursday at 7:10 PM, five minutes before the Chiefs play at the Rams. The Colts, Raiders, Jets and Ravens are on bye. And the 9–2 Bears host the 8–3 Jaguars on Sunday at noon. Only Eyal has ever picked the Bears, and they’re 9–2. At this point the rest of you are just being stubborn.',
+    'The picks are in, all nine of them, and before anyone asks: yes, they went in late. That’s on your commissioner. I was in Las Vegas this week for a conference, and somewhere between the keynote and the buffet, getting your picks into the system slipped past Thursday’s lock. So, by the power vested in me by absolutely nobody, I have ruled that they count. The crow has filed a formal objection. It has been overruled. What happens in Vegas stays in Vegas, except this, apparently, which is now in writing.',
+    'In my defense, I’m already out of the league, so I had nothing riding on it. In Vegas, that makes me the only person in the building who didn’t lose this week.',
+    'Now, the picks. Four of you are on the Broncos, at home against the 1–10 Dolphins on Sunday at 3:05: Karin, Steve, Robin and Eyal. Yes, the same Broncos who scored five points last Friday and cost Eli a life. Eli has opinions. Denver is the biggest favorite on the board, and four of you were happy to forget last week.',
+    'Last week I asked who else was in the Harkov group chat. This week Michele went off on her own, and Steve still had company. It was Karin. Karin, that’s not a denial.',
+    'Michele, meanwhile, has adopted Orit’s methods for good. Her family lives in the Bay Area, so she took Tampa Bay, at home against the 1–10 Chargers at noon. Last week it was JJ, this week it’s the Bay. Orit, you’ve created a monster.',
+    'And speaking of Orit: she took the Packers at the 3–8 Saints. Why? G. As in Galia. Orit’s real first name. That’s a cat, a horse, a jaguar, a star sign, her head, and now her own initial. Orit, at this rate you’ll be picking by blood type by the playoffs.',
+    'Robin is on the Broncos too, and Robin, I see what you did. Last week I told you to only watch games with a team your dad is rooting for. Your dad took the Broncos. You took the Broncos. You’re cleared to watch. If Denver loses, we’ll know it was Eyal all along.',
+    'Last week I told you that only Eyal had ever picked the 9–2 Bears and the rest of you were just being stubborn. Two of you listened: Aaron and Jordan are both on the Bears, at home against the 8–3 Jaguars at noon. Eyal, our die-hard Bears fan, is not one of them, since he used them in Week 11. So on Sunday, he gets to root for the Bears at noon and the Broncos at three, and for once, he’s not rooting against anybody.',
+    'Eli shook off last Friday and took the 8–3 Lions at the 3–8 Falcons at noon. That’s a big cat again, so Zoey approves, and nobody else in the family is on Detroit, so if it works, Eli gets to say he figured it out alone.',
+    'The final board: four on the Broncos, two on the Bears, and one each on the Buccaneers, the Lions and the Packers. Nobody had Thursday night, when Kansas City beat the Rams 17–10. Five of you play at noon on Sunday, and the four Broncos sweat it out at 3:05. Five of you are on your last life: Robin and Eyal on the Broncos, Aaron on the Bears, Eli on the Lions and Orit on the Packers.',
+    'One last thing: this week’s late picks were a one-time ruling, brought to you by Las Vegas. Next week I’ll be home, and the lock is the lock.',
   ],
   callout:
-    'Text me your week 13 pick before 7:10 PM Thursday, five minutes before the Chiefs at the Rams kick off. Reminders are not guaranteed, and a missed pick costs a life.',
+    'Your week 13 pick locked at 7:10 PM Thursday, and this week’s late picks were a one-time commissioner’s ruling. Next week, text me your pick before the lock, and a missed pick still costs a life.',
 }
 
 export const NOTES: Record<number, LeagueNote> = {
@@ -193,5 +192,5 @@ export const NOTES: Record<number, LeagueNote> = {
   10: WEEK_10_PICKS,
   11: WEEK_11_PICKS,
   12: WEEK_12_PICKS,
-  13: WEEK_13,
+  13: WEEK_13_PICKS,
 }
