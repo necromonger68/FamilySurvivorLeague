@@ -81,12 +81,32 @@ describe('demo fixture', () => {
     }
   })
 
+  /**
+   * Weeks where the commissioner accepted picks recorded after the deadline,
+   * and why. Each one is a deliberate, one-off ruling: add a week here only on
+   * the commissioner's say-so, with the reason, never to make a typo pass.
+   * Picks in these weeks are still recorded at their real (late) time, and
+   * must still be in before their own game kicks off.
+   */
+  const LATE_PICKS_ACCEPTED: Record<number, string> = {
+    13: 'The commissioner relayed six picks after the Thursday lock (recorded Dec 4); none of their games had started.',
+  }
+
   it('records every pick as submitted before that week’s deadline', () => {
     // Evaluated past the end of the season so every week has its deadline.
     const evaluation = evaluateSeason(snapshot, { now: '2027-03-01T00:00:00.000Z' })
     for (const pick of snapshot.picks) {
       const deadline = evaluation.weeks.find((w) => w.week === pick.week)?.deadlineAt
       expect(deadline, `week ${pick.week} has no deadline`).toBeTruthy()
+      if (LATE_PICKS_ACCEPTED[pick.week]) {
+        const game = gamesById.get(pick.gameId)
+        expect(game, `${pick.playerId} week ${pick.week} has no game`).toBeTruthy()
+        expect(
+          new Date(pick.submittedAt).getTime(),
+          `${pick.playerId} week ${pick.week} (late pick accepted) submitted ${pick.submittedAt}, after its game kicked off`,
+        ).toBeLessThan(new Date(game!.kickoffAt).getTime())
+        continue
+      }
       expect(
         new Date(pick.submittedAt).getTime(),
         `${pick.playerId} week ${pick.week} submitted ${pick.submittedAt}, after the ${deadline} deadline`,
