@@ -840,6 +840,19 @@
       "source": "commissioner"
     },
     {
+      "id": "pick-aaron-harkov-14",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "aaron-harkov",
+      "week": 14,
+      "teamId": "CAR",
+      "gameId": "2026-w14-NO-at-CAR",
+      "submittedAt": "2026-12-10T20:07:00.000Z",
+      "updatedAt": "2026-12-10T20:07:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
       "id": "pick-robin-herman-7",
       "leagueId": "demo-league",
       "seasonId": "demo-2026",
@@ -1308,6 +1321,19 @@
       "source": "commissioner"
     },
     {
+      "id": "pick-eli-harkov-14",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "eli-harkov",
+      "week": 14,
+      "teamId": "MIN",
+      "gameId": "2026-w14-MIN-at-NE",
+      "submittedAt": "2026-12-10T22:43:00.000Z",
+      "updatedAt": "2026-12-10T22:43:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
       "id": "pick-jordan-harkov-7",
       "leagueId": "demo-league",
       "seasonId": "demo-2026",
@@ -1395,6 +1421,19 @@
       "gameId": "2026-w13-JAX-at-CHI",
       "submittedAt": "2026-12-05T02:57:00.000Z",
       "updatedAt": "2026-12-05T02:57:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
+      "id": "pick-jordan-harkov-14",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "jordan-harkov",
+      "week": 14,
+      "teamId": "JAX",
+      "gameId": "2026-w14-PIT-at-JAX",
+      "submittedAt": "2026-12-10T20:07:00.000Z",
+      "updatedAt": "2026-12-10T20:07:00.000Z",
       "version": 1,
       "source": "commissioner"
     },
