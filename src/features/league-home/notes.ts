@@ -186,25 +186,26 @@ const WEEK_13_PICKS: LeagueNote = {
 }
 
 /**
- * Week 14: the week 13 recap plus a look at week 14. Posts early, once every
- * week 13 pick has a result, since nobody picked the Sunday and Monday night
- * games. Scores and records checked against the ESPN scoreboard; it names no
- * week 14 picks.
+ * Week 14, after the lock. It names every pick, so it replaces the week 13
+ * recap only once the picks are in. Records, lines and kickoffs checked
+ * against the ESPN scoreboard.
  */
-const WEEK_14: LeagueNote = {
+const WEEK_14_PICKS: LeagueNote = {
   heading: 'Word from the commissioner',
-  postEarly: true,
   lines: [
-    'Week 13 is in the books, and for the first time since Week 9, nobody lost anything. All nine of you won. The crow checked twice. Then he checked with the sportsbooks in Vegas, just in case I’d had something to do with it. I had not.',
-    'The Broncos, who scored five points the Friday before, scored 41 against Miami. Denver won 41–10, so Karin, Steve, Robin and Eyal all move on, and Eli would like to know where that was last week. Robin, you watched, your dad was on the same team, and Denver won by 31. The system works.',
-    'Aaron and Jordan finally joined the Bears, and the Bears beat Jacksonville 27–9. Chicago is 10–2. Three of you have picked the Bears this season, and all three of you won. Everyone else: I’m not saying anything. I’m just saying 10–2.',
-    'Now, about Eyal. Last week I wrote that on Sunday, for once, Eyal wasn’t rooting against anybody. I owe everyone a correction. Eyal was rooting against the Lions and the Packers, because they’re in the Bears’ division, and a true Bears fan wants them to lose every single week. No exceptions. Not for his nephew Eli. Not for his own wife. And he was rooting against Tampa Bay, because the Buccaneers burned him in another pool last week, so his sister Michele was out of luck too. His wife, his sister and his nephew, all on Eyal’s list, in one afternoon.',
-    'Here’s the good news: Eyal went 0 for 3. The Lions won 20–12 in Atlanta, Tampa beat the Chargers 20–12, and Orit’s G-for-Galia Packers won 33–20 in New Orleans. Michele’s Bay system works. Orit’s initial system works. And Eyal’s rooting-against-his-family system is 0 for 3 this week. Back in Week 8 I told you that you can trust Eyal to remember, just not to root for you. It turns out it doesn’t matter. You can win anyway.',
-    'The official count: nine still alive, same as last week. Four still have two lives: Karin, Steve, Michele and Jordan, and all four are now seven for seven. Five are on their last life: Orit, Eyal, Aaron, Robin and Eli. On the sidelines: Eden, Tzvi and your commissioner, who is back from Vegas and entering picks on time.',
-    'Week 14: the lock is Thursday at 7:10 PM, five minutes before the 9–3 Vikings play at New England. Dallas and Arizona are on bye. Those are the two teams that knocked out Eden and me, so this is the most either of them has done for our household all season. The 10–2 Bears visit the 1–11 Dolphins, the biggest favorite on the board, and only three of you have used them. The Lions host the 2–10 Titans, so Eyal will be rooting for Tennessee. And on Sunday night, the Packers host the Bills. You can guess who Eyal’s rooting for.',
+    'The picks are in, all nine of them, and before the lock. Last week I promised I’d be home. I am in Iowa, for work. But every pick went in on time, and if some of them may or may not have been entered during meetings, that’s between me and my calendar. The crow has withdrawn his objection. My coworkers may be filing their own.',
+    'First, happy birthday to Orit, whose birthday was Tuesday. That’s Eyal, Michele, Jordan and now Orit, four family birthdays in three weeks. The crow would like to know if anyone in this family was born in the spring.',
+    'Now, the big story. Four of you are on the 10–2 Bears at the 1–11 Dolphins on Sunday at noon: Michele, Karin, Orit and Robin. Chicago is a 15.5-point favorite, the biggest on the board. Last week I told you three people had picked the Bears all season and all three won. The rest of you heard me.',
+    'Orit, for the record, started the week on the Lions, thought about the Panthers, and landed on the Bears. That’s three teams in four days. She has tried colors, animals, a star sign, her head and her own initial. This week’s system appears to be all of them at once.',
+    'And that means something historic: Eyal’s wife, both of his daughters and his sister are all on the Bears. For the first time this season, Eyal gets to root for the same team as his family. Enjoy it, everyone. It won’t last past noon.',
+    'Because Eyal himself isn’t on the Bears. He used them in Week 11, so he took the 7–5 Browns at home against the 3–9 Falcons. Cleveland was Robin’s very first pick, back in Week 7. So Eyal will be rooting for his own team and for his daughter’s old one, which is the nicest thing I’ve ever written about him.',
+    'Steve took the 9–3 Lions at home against the 2–10 Titans, so Eyal will be rooting for Tennessee. Steve, you’re his brother-in-law. You knew this when you married into the family.',
+    'Eli, meanwhile, took the 9–3 Vikings at New England tonight. Eli has now picked the Packers, the Lions and the Vikings this season: all three of the Bears’ division rivals. Eli, your uncle has noticed. Your uncle is taking it personally. You’re first up, on your last life, at 7:15 tonight, and Eyal will be watching.',
+    'Aaron took the 6–6 Panthers at home against the 3–9 Saints. Carolina was Eyal’s first pick of the season, so even Aaron is borrowing from the HP Israel playbook. And Jordan took the Jaguars, at home against the Steelers on Monday night. Back in Week 12, Michele picked Jacksonville because they’re “JJ.” This week, the real JJ picked them herself. Jacksonville is a 6.5-point favorite, and Jordan gets to sweat it out last, on Monday night.',
+    'The final board: four on the Bears, and one each on the Vikings, the Browns, the Lions, the Panthers and the Jaguars. Eli plays tonight, seven of you play at noon on Sunday, and Jordan closes it out Monday. Five of you are on your last life: Orit and Robin on the Bears, Eyal on the Browns, Aaron on the Panthers and Eli on the Vikings.',
   ],
   callout:
-    'Text me your week 14 pick before 7:10 PM Thursday, five minutes before the Vikings at the Patriots kick off. Reminders are not guaranteed, and a missed pick costs a life.',
+    'Your week 14 pick locked at 7:10 PM Thursday. For next week, text me your pick before the lock. Reminders are not guaranteed, and a missed pick costs a life.',
 }
 
 export const NOTES: Record<number, LeagueNote> = {
@@ -215,5 +216,5 @@ export const NOTES: Record<number, LeagueNote> = {
   11: WEEK_11_PICKS,
   12: WEEK_12_PICKS,
   13: WEEK_13_PICKS,
-  14: WEEK_14,
+  14: WEEK_14_PICKS,
 }
