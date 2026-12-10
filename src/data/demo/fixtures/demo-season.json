@@ -450,6 +450,19 @@
       "source": "commissioner"
     },
     {
+      "id": "pick-karin-israel-14",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "karin-israel",
+      "week": 14,
+      "teamId": "CHI",
+      "gameId": "2026-w14-CHI-at-MIA",
+      "submittedAt": "2026-12-09T13:54:00.000Z",
+      "updatedAt": "2026-12-09T13:54:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
       "id": "pick-maya-israel-7",
       "leagueId": "demo-league",
       "seasonId": "demo-2026",
@@ -619,6 +632,19 @@
       "source": "commissioner"
     },
     {
+      "id": "pick-steve-harkov-14",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "steve-harkov",
+      "week": 14,
+      "teamId": "DET",
+      "gameId": "2026-w14-TEN-at-DET",
+      "submittedAt": "2026-12-10T17:30:00.000Z",
+      "updatedAt": "2026-12-10T17:30:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
       "id": "pick-eyal-israel-7",
       "leagueId": "demo-league",
       "seasonId": "demo-2026",
@@ -706,6 +732,19 @@
       "gameId": "2026-w13-MIA-at-DEN",
       "submittedAt": "2026-12-05T02:57:00.000Z",
       "updatedAt": "2026-12-05T02:57:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
+      "id": "pick-eyal-israel-14",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "eyal-israel",
+      "week": 14,
+      "teamId": "CLE",
+      "gameId": "2026-w14-ATL-at-CLE",
+      "submittedAt": "2026-12-10T17:30:00.000Z",
+      "updatedAt": "2026-12-10T17:30:00.000Z",
       "version": 1,
       "source": "commissioner"
     },
@@ -892,6 +931,19 @@
       "source": "commissioner"
     },
     {
+      "id": "pick-robin-herman-14",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "robin-herman",
+      "week": 14,
+      "teamId": "CHI",
+      "gameId": "2026-w14-CHI-at-MIA",
+      "submittedAt": "2026-12-10T17:30:00.000Z",
+      "updatedAt": "2026-12-10T17:30:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
       "id": "pick-tzvi-herman-7",
       "leagueId": "demo-league",
       "seasonId": "demo-2026",
@@ -1048,6 +1100,19 @@
       "source": "commissioner"
     },
     {
+      "id": "pick-michele-harkov-14",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "michele-harkov",
+      "week": 14,
+      "teamId": "CHI",
+      "gameId": "2026-w14-CHI-at-MIA",
+      "submittedAt": "2026-12-07T16:51:00.000Z",
+      "updatedAt": "2026-12-07T16:51:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
       "id": "pick-orit-israel-7",
       "leagueId": "demo-league",
       "seasonId": "demo-2026",
@@ -1135,6 +1200,19 @@
       "gameId": "2026-w13-GB-at-NO",
       "submittedAt": "2026-12-05T02:57:00.000Z",
       "updatedAt": "2026-12-05T02:57:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
+      "id": "pick-orit-israel-14",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "orit-israel",
+      "week": 14,
+      "teamId": "CHI",
+      "gameId": "2026-w14-CHI-at-MIA",
+      "submittedAt": "2026-12-10T17:30:00.000Z",
+      "updatedAt": "2026-12-10T17:30:00.000Z",
       "version": 1,
       "source": "commissioner"
     },
