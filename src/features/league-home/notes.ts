@@ -208,6 +208,29 @@ const WEEK_14_PICKS: LeagueNote = {
     'Your week 14 pick locked at 7:10 PM Thursday. For next week, text me your pick before the lock. Reminders are not guaranteed, and a missed pick costs a life.',
 }
 
+/**
+ * Week 15: the week 14 recap plus a look at week 15. Posts early, once every
+ * week 14 pick has a result. Scores and records checked against the ESPN
+ * scoreboard and box scores; it names no week 15 picks.
+ */
+const WEEK_15: LeagueNote = {
+  heading: 'Word from the commissioner',
+  postEarly: true,
+  lines: [
+    'This note is a day late, and for once it’s not Vegas or Iowa. Eden came home from school on Monday, and the commissioner had priorities. Eden has been out of the league since Week 8, so she’s the only person in this family who watched football this weekend completely stress-free.',
+    'And for the second week in a row: nobody lost anything. All nine of you won. Again. The crow has stopped checking. He’s starting to think he’s been assigned to the wrong league.',
+    'Eli went first, on his last life, on Thursday night, and the Vikings made him earn it. Minnesota beat New England 10–9. The Patriots kicked a 60-yard field goal, then pulled within one with under six minutes left, and Eli got to spend the rest of the game finding out exactly how long six minutes is. Eli, you survived. Your uncle, who was rooting for the Patriots, did not enjoy it.',
+    'Michele, Karin, Orit and Robin all had the Bears at the 1–11 Dolphins, a 15.5-point favorite. Chicago won 29–23, and Miami kicked a field goal with 1:13 left to make it uncomfortable. That’s a six-point win as a 15.5-point favorite, which is the most Bears thing that has ever happened. But for one afternoon, Eyal and his whole household rooted for the same team, and it worked. Chicago is 11–2.',
+    'Eyal’s own Browns beat Atlanta 27–13, so Robin’s old Week 7 team came through for her dad. Steve’s Lions beat the Titans 31–24, despite Eyal rooting for Tennessee, who scored a touchdown with under two minutes left just to get his hopes up. Eyal’s rooting record this week: the Vikings won, the Lions won, and the only team he rooted against that actually lost was the Packers, who fell 40–37 to Buffalo on Sunday night. Nobody in this league picked the Packers. Eyal, that’s technically a win.',
+    'Aaron’s Panthers beat the Saints 52–35. Fifty-two. Bryce Young threw four touchdowns and Chuba Hubbard ran for three more. That’s more points than the Broncos scored in Weeks 12 and 13 combined, and Eli would like that stat removed from this note. Request denied.',
+    'And Jordan closed it out on Monday night: the Jaguars beat the Steelers 27–9. Back in Week 7, four of the five Harkovs took Pittsburgh, Jordan included. This week the real JJ beat them. Jacksonville is 9–4, and the Steelers are learning that the Harkovs only stay loyal for one week.',
+    'The official count: nine still alive, same as last week, and the week before. Four still have two lives: Karin, Steve, Michele and Jordan, all now eight for eight. Five are on their last life: Orit, Eyal, Aaron, Robin and Eli. On the sidelines: Eden, Tzvi and your commissioner, who is happy to have Eden home and is still waiting for one of you to lose so the crow has something to do.',
+    'Week 15: the lock is Thursday at 7:10 PM, five minutes before the 12–1 49ers play the 2–11 Chargers. There are no byes, so every team is available, if you haven’t used it. There’s also Saturday football: the Seahawks at the Eagles, then the 11–2 Bears at the 11–2 Bills on Saturday night. Seven of you have already used the Bears; only Steve and Eli haven’t. And a note for anyone thinking about Kansas City on Monday night: Patrick Mahomes tweaked his hamstring against the Bengals and is listed as questionable. He says he’ll play. Do with that what you will.',
+  ],
+  callout:
+    'Text me your week 15 pick before 7:10 PM Thursday, five minutes before the 49ers at the Chargers kick off. Reminders are not guaranteed, and a missed pick costs a life.',
+}
+
 export const NOTES: Record<number, LeagueNote> = {
   7: WEEK_7_PICKS,
   8: WEEK_8_PICKS,
@@ -217,4 +240,5 @@ export const NOTES: Record<number, LeagueNote> = {
   12: WEEK_12_PICKS,
   13: WEEK_13_PICKS,
   14: WEEK_14_PICKS,
+  15: WEEK_15,
 }
