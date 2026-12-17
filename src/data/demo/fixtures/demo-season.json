@@ -463,6 +463,19 @@
       "source": "commissioner"
     },
     {
+      "id": "pick-karin-israel-15",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "karin-israel",
+      "week": 15,
+      "teamId": "GB",
+      "gameId": "2026-w15-MIA-at-GB",
+      "submittedAt": "2026-12-17T18:18:00.000Z",
+      "updatedAt": "2026-12-17T18:18:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
       "id": "pick-maya-israel-7",
       "leagueId": "demo-league",
       "seasonId": "demo-2026",
@@ -1486,6 +1499,19 @@
       "gameId": "2026-w14-PIT-at-JAX",
       "submittedAt": "2026-12-10T20:07:00.000Z",
       "updatedAt": "2026-12-10T20:07:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
+      "id": "pick-jordan-harkov-15",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "jordan-harkov",
+      "week": 15,
+      "teamId": "GB",
+      "gameId": "2026-w15-MIA-at-GB",
+      "submittedAt": "2026-12-15T20:34:00.000Z",
+      "updatedAt": "2026-12-15T20:34:00.000Z",
       "version": 1,
       "source": "commissioner"
     },
