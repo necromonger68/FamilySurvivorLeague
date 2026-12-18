@@ -892,6 +892,19 @@
       "source": "commissioner"
     },
     {
+      "id": "pick-aaron-harkov-15",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "aaron-harkov",
+      "week": 15,
+      "teamId": "WAS",
+      "gameId": "2026-w15-ATL-at-WAS",
+      "submittedAt": "2026-12-18T00:18:00.000Z",
+      "updatedAt": "2026-12-18T00:18:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
       "id": "pick-robin-herman-7",
       "leagueId": "demo-league",
       "seasonId": "demo-2026",
@@ -1291,6 +1304,19 @@
       "gameId": "2026-w14-CHI-at-MIA",
       "submittedAt": "2026-12-10T17:30:00.000Z",
       "updatedAt": "2026-12-10T17:30:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
+      "id": "pick-orit-israel-15",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "orit-israel",
+      "week": 15,
+      "teamId": "SEA",
+      "gameId": "2026-w15-SEA-at-PHI",
+      "submittedAt": "2026-12-18T00:15:00.000Z",
+      "updatedAt": "2026-12-18T00:15:00.000Z",
       "version": 1,
       "source": "commissioner"
     },
