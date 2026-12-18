@@ -209,26 +209,27 @@ const WEEK_14_PICKS: LeagueNote = {
 }
 
 /**
- * Week 15: the week 14 recap plus a look at week 15. Posts early, once every
- * week 14 pick has a result. Scores and records checked against the ESPN
- * scoreboard and box scores; it names no week 15 picks.
+ * Week 15, after the lock. It names every pick, so it replaces the week 14
+ * recap only once the picks are in. Records, lines and kickoffs checked
+ * against the ESPN scoreboard.
  */
-const WEEK_15: LeagueNote = {
+const WEEK_15_PICKS: LeagueNote = {
   heading: 'Word from the commissioner',
-  postEarly: true,
   lines: [
-    'This note is a day late, and for once it’s not Vegas or Iowa. Eden came home from school on Monday, and the commissioner had priorities. Eden has been out of the league since Week 8, so she’s the only person in this family who watched football this weekend completely stress-free.',
-    'And for the second week in a row: nobody lost anything. All nine of you won. Again. The crow has stopped checking. He’s starting to think he’s been assigned to the wrong league.',
-    'Eli went first, on his last life, on Thursday night, and the Vikings made him earn it. Minnesota beat New England 10–9. The Patriots kicked a 60-yard field goal, then pulled within one with under six minutes left, and Eli got to spend the rest of the game finding out exactly how long six minutes is. Eli, you survived. Your uncle, who was rooting for the Patriots, did not enjoy it.',
-    'Michele, Karin, Orit and Robin all had the Bears at the 1–11 Dolphins, a 15.5-point favorite. Chicago won 29–23, and Miami kicked a field goal with 1:13 left to make it uncomfortable. That’s a six-point win as a 15.5-point favorite, which is the most Bears thing that has ever happened. But for one afternoon, Eyal and his whole household rooted for the same team, and it worked. Chicago is 11–2.',
-    'Eyal’s own Browns beat Atlanta 27–13, so Robin’s old Week 7 team came through for her dad. Steve’s Lions beat the Titans 31–24, despite Eyal rooting for Tennessee, who scored a touchdown with under two minutes left just to get his hopes up. Eyal’s rooting record this week: the Vikings won, the Lions won, and the only team he rooted against that actually lost was the Packers, who fell 40–37 to Buffalo on Sunday night. Nobody in this league picked the Packers. Eyal, that’s technically a win.',
-    'Aaron’s Panthers beat the Saints 52–35. Fifty-two. Bryce Young threw four touchdowns and Chuba Hubbard ran for three more. That’s more points than the Broncos scored in Weeks 12 and 13 combined, and Eli would like that stat removed from this note. Request denied.',
-    'And Jordan closed it out on Monday night: the Jaguars beat the Steelers 27–9. Back in Week 7, four of the five Harkovs took Pittsburgh, Jordan included. This week the real JJ beat them. Jacksonville is 9–4, and the Steelers are learning that the Harkovs only stay loyal for one week.',
-    'The official count: nine still alive, same as last week, and the week before. Four still have two lives: Karin, Steve, Michele and Jordan, all now eight for eight. Five are on their last life: Orit, Eyal, Aaron, Robin and Eli. On the sidelines: Eden, Tzvi and your commissioner, who is happy to have Eden home and is still waiting for one of you to lose so the crow has something to do.',
-    'Week 15: the lock is Thursday at 7:10 PM, five minutes before the 12–1 49ers play the 2–11 Chargers. There are no byes, so every team is available, if you haven’t used it. There’s also Saturday football: the Seahawks at the Eagles, then the 11–2 Bears at the 11–2 Bills on Saturday night. Seven of you have already used the Bears; only Steve and Eli haven’t. And a note for anyone thinking about Kansas City on Monday night: Patrick Mahomes tweaked his hamstring against the Bengals and is listed as questionable. He says he’ll play. Do with that what you will.',
+    'Last week I wrote that for one afternoon, Eyal and his whole household rooted for the same team. I said it wouldn’t last. I was wrong. It lasted, and it got worse. This week Eyal and his family are all rooting for the same team again. That team is the Green Bay Packers.',
+    'Five of you took the 7–6 Packers at home against the 1–12 Dolphins on Sunday at noon: Michele, Robin, Jordan, Karin and Eyal. Green Bay is a 13.5-point favorite, the biggest on the board. It is also the Chicago Bears’ oldest rival, and this family is supposed to be a Bears family.',
+    'Here is how Eyal, our die-hard Bears fan, sent in his pick, word for word: “I can’t believe I’m doing this but I’m picking… One minute I need to puke… Green Bay. Here it comes again,” followed by a nauseous emoji. Eyal, last Sunday night you rooted against the Packers. In Week 13 you rooted against Orit’s Packers. This week, you need them. The crow would like you to know that he has saved that text.',
+    'Michele took it a little better: “It pains me to say this, but I’m picking Green Bay this week.” Meesh is back to the Bay system, since her family lives in the Bay Area. She really wanted the Chiefs, but Mahomes hurt his hamstring, and Michele has a network of friends and coworkers who keep her up to date on every injury report in the league. Michele has been half Bears fan, half 49ers fan for as long as anyone can remember. This week, for one Sunday only, she is also a little bit Packers. We will never speak of it again.',
+    'Then there’s Robin: “I’m going Packers this week!” Exclamation point. No pain. No nausea. Robin, your dad is in a bad place this week, and you sound like you’re picking a brunch spot. Jordan and Karin took the Packers without saying a word about it, which in this family counts as a statement.',
+    'So, to recap: Eyal’s sister, his niece and both of his daughters are on the Packers, and so is Eyal. For the second time in three weeks, Eyal is on the same side as his family. It’s just the wrong side.',
+    'Sharky, meanwhile, went his own way: the 8–5 Seahawks at the 4–9 Eagles, Saturday at 4:00. That’s three weeks in a row Sharky and Meesh haven’t matched: Tampa Bay and Denver, then the Bears and the Lions, and now the Packers and Seattle. The Harkov group chat has officially gone quiet. And Sharky’s birthday is Sunday, so happy birthday, Steve. You get your present a day early, if Seattle wins on Saturday.',
+    'But Sharky isn’t alone in Seattle. Orit took the Seahawks too. She hasn’t told us her system this week, but we know her history: a cat, a horse, a jaguar, an archer’s arrowhead, her own initial. This week, it’s a bird. The crow has noticed, and he’s choosing to be flattered. Orit is in Israel this week, so Saturday’s 4:00 game kicks off at midnight her time. Orit, you’re on your last life. Stay up.',
+    'Eli took the 9–4 Jaguars at the 5–8 Texans on Sunday at noon. Last week, Jordan took Jacksonville and they beat the Steelers by 18, so this week her brother took them too. One catch: Houston is a 3.5-point favorite, so Eli, on his last life, is the only one of you picking an underdog. Zoey approves, though. It’s a big cat.',
+    'And Aaron took the 6–6–1 Commanders at home against the 3–10 Falcons on Sunday at noon. Washington is a 5.5-point favorite, and nobody in this league had picked the Commanders all season until now. Last week, Washington beat Houston in overtime. Houston was Aaron’s Week 12 pick. Aaron has decided to forgive them.',
+    'The final board: five on the Packers, two on the Seahawks, and one each on the Jaguars and the Commanders. Nobody had Thursday night’s 49ers at the Chargers. Steve and Orit go first on Saturday afternoon, and on Saturday night the 11–2 Bears visit the 11–2 Bills, which nobody picked either, so Eyal can root for Chicago on Saturday and Green Bay on Sunday and feel terrible about only one of them. Five of you are on your last life: Orit on the Seahawks, Robin and Eyal on the Packers, Eli on the Jaguars and Aaron on the Commanders.',
   ],
   callout:
-    'Text me your week 15 pick before 7:10 PM Thursday, five minutes before the 49ers at the Chargers kick off. Reminders are not guaranteed, and a missed pick costs a life.',
+    'Your week 15 pick locked at 7:10 PM Thursday. For next week, text me your pick before the lock. Reminders are not guaranteed, and a missed pick costs a life.',
 }
 
 export const NOTES: Record<number, LeagueNote> = {
@@ -240,5 +241,5 @@ export const NOTES: Record<number, LeagueNote> = {
   12: WEEK_12_PICKS,
   13: WEEK_13_PICKS,
   14: WEEK_14_PICKS,
-  15: WEEK_15,
+  15: WEEK_15_PICKS,
 }
