@@ -232,6 +232,29 @@ const WEEK_15_PICKS: LeagueNote = {
     'Your week 15 pick locked at 7:10 PM Thursday. For next week, text me your pick before the lock. Reminders are not guaranteed, and a missed pick costs a life.',
 }
 
+/**
+ * Week 16: the week 15 recap plus a look at week 16. Posts early, once every
+ * week 15 pick has a result, since nobody picked the Monday night game. Scores
+ * and records checked against the ESPN scoreboard and box scores; it names no
+ * week 16 picks.
+ */
+const WEEK_16: LeagueNote = {
+  heading: 'Word from the commissioner',
+  postEarly: true,
+  lines: [
+    'Two weeks ago, the crow told me he thought he’d been assigned to the wrong league. This week, he got his job back.',
+    'First, the good news. Five of you took the Packers, the Bears’ oldest rival, and the Packers beat Miami 28–7. Michele, Robin, Jordan, Karin and Eyal all move on. Eyal’s weekend went like this: on Saturday night, the Bears lost 34–28 in Buffalo. On Sunday, the Packers won by 21. So Eyal lost the game he cared about and won the one that made him nauseous. Eyal, that’s survivor.',
+    'Sharky and Orit had the Seahawks in Philadelphia on Saturday, and it was not relaxing. Seattle was down 17–9 in the third quarter, came back to lead 25–17, and then the Eagles drove all the way to Seattle’s 2-yard line in the final minute before throwing an interception. Happy birthday, Sharky. Your present arrived a day early, and it was gift-wrapped by Seattle’s Nick Emmanwori. Orit watched from Israel, where the game kicked off at midnight. Orit, I hope you stayed up. If you didn’t, now you know you won.',
+    'Eli, on his last life, was the only one of you to pick an underdog, and the Jaguars won 16–10 in Houston. Jacksonville threw for 80 yards. Eighty. Eli won on three field goals, one touchdown, and a Houston interception on the last play. Zoey would like it noted that the big cat came through again.',
+    'And now, the bad news. Aaron took the Commanders at home against the 3–10 Falcons. Washington led 21–14 with under nine minutes left. Atlanta scored a touchdown with 25 seconds to go, went for two instead of the tie, made it, and won 22–21. Aaron was on his last life, so Aaron is out.',
+    'Aaron, you lasted fifteen weeks. That’s longer than Eden, longer than Tzvi, and longer than your commissioner, so you’re joining the sideline as its longest-surviving member. The sideline has snacks, the crow, and no stress. You’ll love it. And to the rest of the Harkovs: four of you are still alive, so the family trophy is still very much in play. Aaron would just like to be thanked in the speech.',
+    'The official count: eight still alive. Four still have two lives: Karin, Steve, Michele and Jordan, now nine for nine. Four are on their last life: Orit, Eyal, Robin and Eli. On the sidelines: Eden, Tzvi, Aaron and your commissioner. And Michele: the Chiefs play the Patriots on Monday night, so you’ll find out whether your Mahomes intel was right. Nobody picked that game, so root for whoever you want.',
+    'Week 16 is Christmas week. The lock is Thursday, Christmas Eve, at 7:10 PM, five minutes before the Texans play at the Eagles. On Christmas Day there are three games, and the first one, at noon, is the Packers at the Bears. Seven of the eight of you have already used Green Bay, and six have used the Bears. Sharky is the only one who could still pick either team, so Eyal’s brother-in-law gets to decide which side of Eyal’s favorite rivalry he’s on. Eyal, this is the one. Happy holidays. There are no byes this week, and the Bills play at Denver and the Rams play at Seattle later on Christmas Day.',
+  ],
+  callout:
+    'Text me your week 16 pick before 7:10 PM Thursday, Christmas Eve, five minutes before the Texans at the Eagles kick off. Reminders are not guaranteed, and a missed pick costs a life.',
+}
+
 export const NOTES: Record<number, LeagueNote> = {
   7: WEEK_7_PICKS,
   8: WEEK_8_PICKS,
@@ -242,4 +265,5 @@ export const NOTES: Record<number, LeagueNote> = {
   13: WEEK_13_PICKS,
   14: WEEK_14_PICKS,
   15: WEEK_15_PICKS,
+  16: WEEK_16,
 }
