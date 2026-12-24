@@ -814,6 +814,19 @@
       "source": "commissioner"
     },
     {
+      "id": "pick-eyal-israel-16",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "eyal-israel",
+      "week": 16,
+      "teamId": "MIN",
+      "gameId": "2026-w16-WAS-at-MIN",
+      "submittedAt": "2026-12-24T21:40:00.000Z",
+      "updatedAt": "2026-12-24T21:40:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
       "id": "pick-aaron-harkov-7",
       "leagueId": "demo-league",
       "seasonId": "demo-2026",
@@ -1044,6 +1057,19 @@
       "gameId": "2026-w15-MIA-at-GB",
       "submittedAt": "2026-12-15T16:30:00.000Z",
       "updatedAt": "2026-12-15T16:30:00.000Z",
+      "version": 1,
+      "source": "commissioner"
+    },
+    {
+      "id": "pick-robin-herman-16",
+      "leagueId": "demo-league",
+      "seasonId": "demo-2026",
+      "playerId": "robin-herman",
+      "week": 16,
+      "teamId": "DET",
+      "gameId": "2026-w16-NYG-at-DET",
+      "submittedAt": "2026-12-24T22:52:00.000Z",
+      "updatedAt": "2026-12-24T22:52:00.000Z",
       "version": 1,
       "source": "commissioner"
     },
