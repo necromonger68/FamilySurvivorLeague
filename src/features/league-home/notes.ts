@@ -233,26 +233,28 @@ const WEEK_15_PICKS: LeagueNote = {
 }
 
 /**
- * Week 16: the week 15 recap plus a look at week 16. Posts early, once every
- * week 15 pick has a result, since nobody picked the Monday night game. Scores
- * and records checked against the ESPN scoreboard and box scores; it names no
- * week 16 picks.
+ * Week 16, after the lock. It names every pick, so it replaces the week 15
+ * recap only once the picks are in. Records, lines and kickoffs checked
+ * against the ESPN scoreboard.
  */
-const WEEK_16: LeagueNote = {
+const WEEK_16_PICKS: LeagueNote = {
   heading: 'Word from the commissioner',
-  postEarly: true,
   lines: [
-    'Two weeks ago, the crow told me he thought he’d been assigned to the wrong league. This week, he got his job back.',
-    'First, the good news. Five of you took the Packers, the Bears’ oldest rival, and the Packers beat Miami 28–7. Michele, Robin, Jordan, Karin and Eyal all move on. Eyal’s weekend went like this: on Saturday night, the Bears lost 34–28 in Buffalo. On Sunday, the Packers won by 21. So Eyal lost the game he cared about and won the one that made him nauseous. Eyal, that’s survivor.',
-    'Sharky and Orit had the Seahawks in Philadelphia on Saturday, and it was not relaxing. Seattle was down 17–9 in the third quarter, came back to lead 25–17, and then the Eagles drove all the way to Seattle’s 2-yard line in the final minute before throwing an interception. Happy birthday, Sharky. Your present arrived a day early, and it was gift-wrapped by Seattle’s Nick Emmanwori. Orit watched from Israel, where the game kicked off at midnight. Orit, I hope you stayed up. If you didn’t, now you know you won.',
-    'Eli, on his last life, was the only one of you to pick an underdog, and the Jaguars won 16–10 in Houston. Jacksonville threw for 80 yards. Eighty. Eli won on three field goals, one touchdown, and a Houston interception on the last play. Zoey would like it noted that the big cat came through again.',
-    'And now, the bad news. Aaron took the Commanders at home against the 3–10 Falcons. Washington led 21–14 with under nine minutes left. Atlanta scored a touchdown with 25 seconds to go, went for two instead of the tie, made it, and won 22–21. Aaron was on his last life, so Aaron is out.',
-    'Aaron, you lasted fifteen weeks. That’s longer than Eden, longer than Tzvi, and longer than your commissioner, so you’re joining the sideline as its longest-surviving member. The sideline has snacks, the crow, and no stress. You’ll love it. And to the rest of the Harkovs: four of you are still alive, so the family trophy is still very much in play. Aaron would just like to be thanked in the speech.',
-    'The official count: eight still alive. Four still have two lives: Karin, Steve, Michele and Jordan, now nine for nine. Four are on their last life: Orit, Eyal, Robin and Eli. On the sidelines: Eden, Tzvi, Aaron and your commissioner. And Michele: the Chiefs play the Patriots on Monday night, so you’ll find out whether your Mahomes intel was right. Nobody picked that game, so root for whoever you want.',
-    'Week 16 is Christmas week. The lock is Thursday, Christmas Eve, at 7:10 PM, five minutes before the Texans play at the Eagles. On Christmas Day there are three games, and the first one, at noon, is the Packers at the Bears. Seven of the eight of you have already used Green Bay, and six have used the Bears. Sharky is the only one who could still pick either team, so Eyal’s brother-in-law gets to decide which side of Eyal’s favorite rivalry he’s on. Eyal, this is the one. Happy holidays. There are no byes this week, and the Bills play at Denver and the Rams play at Seattle later on Christmas Day.',
+    'Before we get to football: Friday is Saba’s birthday. Happy birthday, Saba! That’s six family birthdays since November 19, and yours is the one that explains the rest of us.',
+    'Saba, here’s how your family is doing. Three of your kids entered this league. Two are still alive, and the third is writing this note. Six of your grandkids entered, and four are still alive: Karin, Robin, Jordan and Eli. Add Orit and Sharky, who married into this, and that’s all eight survivors.',
+    'Now, the picks. Last week I pointed out that Sharky was the only one who could still take either side of Friday’s Packers and Bears game, and that he’d be deciding which side of Eyal’s favorite rivalry he was on. Sharky looked at that offer and took the Vikings.',
+    'Then Michele took the Vikings too. Her reason: Minnesota starts with an M, and so does Michele. That’s the whole scouting report. Last week she had a network of insiders and a hamstring update. This week she has the alphabet. It’s also the first time Sharky and Meesh have matched since Week 12, so the Harkov group chat is officially back on. For the record, Maya starts with an M too, and look where that got me.',
+    'And then there’s Eyal, who also took the Vikings. Two weeks ago, I called out Eli for picking the Packers, the Lions and the Vikings, all three of the Bears’ division rivals, and said his uncle was taking it personally. Eyal took the Lions in Week 9. He took the Packers last week. And now, the Vikings. Eli, your uncle owes you an apology. The crow has the paperwork.',
+    'So that’s three of you on the 10–4 Vikings, at home against the 6–7–1 Commanders on Saturday at 7:00. Minnesota is a 7-point favorite. You may remember Washington as the team that knocked Aaron out last week with 25 seconds left. Now Aaron’s mom, dad and uncle are all counting on Washington to lose again. Aaron, that’s not revenge, exactly, but it’s the thought that counts.',
+    'Karin took the 9–5 Bengals at the 4–10 Colts on Saturday at 3:30. Cincinnati is a 7.5-point favorite, the biggest on the board. Eyal, Orit, Robin and Tzvi have all had their turn with the Bengals this season, so Karin completes the set for the HP Israel household. Zoey has waited eight weeks for this and would like everyone to know she never doubted it.',
+    'Eli and Jordan both took the 8–6 Patriots at the 5–9 Jets on Sunday at noon, and the Jets are 3-point favorites. That makes Eli the league’s official underdog correspondent, two weeks in a row, on his last life. Two weeks ago, he needed the Patriots to lose, and they did, by one point. Jordan won with the Jets in Week 12, and now she needs them to lose. The Harkov kids do not do loyalty. They do results.',
+    'And then there are the 11–3 Lions, at home against the 8–5–1 Giants on Monday night. Detroit is a 6-point favorite, and it has two of you: Orit and Robin, mother and daughter, both on their last life, in the very last game of the week. Robin had the Packers last week and has the Lions this week, so she’s one Vikings pick away from joining her dad and Eli in the club.',
+    'Orit, you may recall, started Week 14 on the Lions, then thought about the Panthers, then took the Bears. It took her two weeks, but she got there. The Lions are also her third big cat of the season, after the Bengals and the Jaguars. And in Week 12 she took the Giants with her head, not her heart, and they won for her. On Monday, she needs them to lose. As for Eyal: his wife and his daughter need Detroit, and Detroit came into this week tied with his Bears at 11–3. Eyal, choose your words carefully on Monday night.',
+    'Now, a confession. I keep saying I’m not going to remind people, and then I keep reminding people. This week I found a loophole: I told Eyal that while I may not be sending reminders, he may want to send his family one. Hint, hint. So poor Karin, who was the first one in this week, like always, got reminded anyway and texted me her pick all over again. Karin, you did nothing wrong. You never do. Orit and Robin, you were saved. And before anyone gets upset, I’ve done the same for plenty of you, so I’m being fair. But that’s it. No more freebies. The crow has asked for that in writing, and this is it.',
+    'The final board: three on the Vikings, two on the Patriots, two on the Lions, and Karin on her own with the Bengals. Four of you are on your last life: Eyal on the Vikings, Eli on the Patriots, and Orit and Robin on the Lions. And nobody has the Packers or the Bears on Friday at noon, so Eyal gets to root for Chicago with nothing on the line but his happiness. Happy holidays, everyone, and happy birthday, Saba.',
   ],
   callout:
-    'Text me your week 16 pick before 7:10 PM Thursday, Christmas Eve, five minutes before the Texans at the Eagles kick off. Reminders are not guaranteed, and a missed pick costs a life.',
+    'Your week 16 pick locked at 7:10 PM Thursday. For next week, text me your pick before the lock. There are no more reminders, and a missed pick costs a life.',
 }
 
 export const NOTES: Record<number, LeagueNote> = {
@@ -265,5 +267,5 @@ export const NOTES: Record<number, LeagueNote> = {
   13: WEEK_13_PICKS,
   14: WEEK_14_PICKS,
   15: WEEK_15_PICKS,
-  16: WEEK_16,
+  16: WEEK_16_PICKS,
 }
