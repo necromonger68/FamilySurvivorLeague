@@ -258,29 +258,27 @@ const WEEK_16_PICKS: LeagueNote = {
 }
 
 /**
- * Week 17: the week 16 recap, the new pick window, and a look at week 17.
- * Posts early, once every week 16 pick has a result. Scores and records
- * checked against the ESPN scoreboard and play-by-play; it names no week 17
- * picks.
+ * Week 17, after the lock. It names every pick, so it replaces the week 16
+ * recap only once the picks are in. Records, lines and kickoffs checked
+ * against the ESPN scoreboard.
  */
-const WEEK_17: LeagueNote = {
+const WEEK_17_PICKS: LeagueNote = {
   heading: 'Word from the commissioner',
-  postEarly: true,
   lines: [
-    'Eyal is out. He would like you all to know that these notes will be boring now that he’s gone. Eyal, you’re the first word of the first sentence. You’re not gone. You’re material.',
-    'Let’s review. Last week I wrote that Eyal could root for the Bears on Friday with nothing on the line but his happiness. And he got it! Green Bay scored with 1:16 left, went for two to tie, missed, and the Bears won 21–19. It was a beautiful Friday. Then came Saturday. This season Eyal, our die-hard Bears fan, took the Lions, the Packers and the Vikings, all three of the Bears’ division rivals. The first two let him live. The third one got him. The crow calls that a pattern. The Bears call it justice.',
-    'It took all three Vikings pickers down together. Minnesota led Washington 10–0, then scored nothing for the rest of the night. Down 17–10, the Vikings started at their own 6-yard line, drove 87 yards, and with under two minutes left, threw an interception at the goal line. Meesh picked Minnesota because it starts with an M. So does “misery.” Sharky matched his wife for the first time since Week 12, and they each lost a life. The Harkov group chat was back on for exactly one week, and I assume it is now very quiet in there.',
-    'A word about the Washington Commanders, who have now cost this family five lives. They beat Tzvi’s Giants in Week 10. They lost for Aaron in Week 15. Then they turned around and won, against Sharky, Meesh and Eyal. When we need them to win, they lose. When we need them to lose, they win. Aaron, you were right about Washington. You were just six days early.',
-    'And then there were the Patriots, who lost to the Jets 34–0. Zero. Eli, our underdog correspondent, has filed his final report, and it’s blank. Eli is out. Jordan had the Patriots too, and lost her first life of the season. She won with those same Jets back in Week 12, then picked against them. The Jets remembered. The Jets, who have forgotten how to do everything else, remembered that.',
-    'Now for the good news, and all of it happened to Eyal’s family. Orit and Robin sweated out the last game of the week, on their last life. Detroit was up 14–0, then only up four, and won 17–10 when the Giants’ last pass hit the ground with two seconds left. Orit, Robin, I hope somebody checked on you. And Karin’s Bengals won 41–23. Karin is ten for ten. She’s the only perfect record left, and the only one of you with two lives. Zoey is accepting tributes.',
-    'So here’s where we are. Three perfect records gone, five lives lost, and two of you out, all in one weekend. The seven weeks before that cost us six lives combined. Six of you are left: Karin with two lives, and Orit, Robin, Sharky, Meesh and Jordan with one each. On the sidelines: Eden, Tzvi, Aaron, Eyal, Eli and your commissioner. Six in, six out. The sideline needs a bigger couch.',
-    'And look at who’s left. Orit, Karin and Robin. Sharky, Meesh and Jordan. Three from Eyal’s family against three Harkovs. It’s a family feud, and I mean that literally. Eyal spent this whole season rooting against his own wife and daughters, and now they’re all still standing and he’s making the snacks. Eyal, pick a side. Choose carefully. You’re married to one of them.',
-    'Now, new rules, because it’s kill or be killed. Rule one: I will NOT be reminding anyone. Not a text, not a hint, not a “so, how’s your week going?” Not even through Eyal. You snooze, you lose. Rule two: the window opens Tuesday at 7:00 PM and closes Thursday at 6:45 PM, Central. That’s 25 minutes before the site locks, because I need time to get your pick in and posted. Rule three: I’m writing down the time every pick comes in. The crow is my witness, and he has a watch now.',
-    'Rule four: send me your team and the spread. Not just “Bears.” I want “Bears −4.5.” If you’re going to bet your life on a team, you should at least know what Vegas thinks of it. Your team still only has to win the game. It doesn’t have to cover.',
-    'Week 17 starts Thursday, New Year’s Eve, with the Ravens at the Bengals at 7:15. All six of you have already used Cincinnati, so nobody can hide there. And on Sunday at 3:25, it’s the 12–3 Lions at the 12–3 Bears. Orit and Robin, thank you for borrowing Detroit. Eyal would like it returned, and beaten. Two weeks left. Happy New Year, everyone. May your resolutions last longer than the Vikings’ lead.',
+    'I said no reminders. I sent no reminders. And all six of you got your picks in by 8:22 PM Wednesday, more than 22 hours before the deadline. So it turns out you could do this the whole time. The crow would like a word about the last ten weeks.',
+    'He also kept the log, as promised. Meesh was first, at 7:03 PM Tuesday, three minutes after the window opened. Jordan was next, at 12:14 AM. Jordan, go to bed. Sharky came in at 7:43 Wednesday morning, before most people have had coffee. Then Orit, Karin and Robin all landed on Wednesday night between 7:33 and 8:22. That’s 49 minutes. Remember that number.',
+    'Because Karin and Robin both took the 49ers. San Francisco is 13–2, at home against the 4–11 Eagles, and a 16.5-point favorite, the biggest on the board. It’s also the Harkovs’ home team, and not one Harkov still in this league can use it, because all three did back in Week 9. Last week I called this a family feud. Eyal’s daughters just walked into the Harkovs’ house, sat on the good couch, and took the remote.',
+    'Meesh, our half-49ers fan, actually asked for the 49ers first. I had to tell her she’d already used them. So she took the Chiefs, the team that beat her 49ers 20–9 last week. That’s not a pick, that’s a rebound. She wanted Kansas City two weeks ago too, but Mahomes had a bad hamstring. He’s healthy now, and the 10–5 Chiefs are 7.5-point favorites at the 3–12 Chargers. Meesh goes first, Saturday night at 7:00.',
+    'Jordan took the 10–5 Vikings at the 6–9 Jets. Let’s walk through that. Last week the Vikings took a life from her mom and a life from her dad. Last week the Jets took a life from her, 34–0. Jordan looked at the team that hurt her parents and the team that hurt her, and put her last life on that exact game. That’s not a pick either. That’s family therapy.',
+    'Orit took the 13–2 Bills at the 1–14 Dolphins. So far she’s had a cat, a horse, a jaguar, a bear, a bird and a lion, and now she has a buffalo. At this point it’s not a system, it’s an ark. But here’s something she may not know: this family has picked against Miami 19 times this season and won 18 of them. The one loss was Aaron, in Week 7, and it’s the only game the Dolphins have won all year. Aaron, I’m sorry. I had to look it up, so now everyone has to know.',
+    'And then there’s Sharky. Sharky took the Bears. The 12–3 Bears, at home against the 12–3 Lions, Sunday at 3:25, with first place on the line. Eyal, last week I told you to pick a side: your wife and daughters, or the Harkovs. Sharky has picked it for you. If your Bears win, Sharky lives, and he’s coming for your entire household. If your Bears lose, Sharky is out, and your family is one step closer to the title. You have waited all season for this game. Enjoy it.',
+    'Robin, you have a problem too. When you watch your team, they lose. That’s just science. Your 49ers and your dad’s Bears both kick off at 3:25. Watch the 49ers, and you could knock yourself out. Watch the Bears, and you could knock Sharky out, and your dad may never speak to you again. The crow suggests a nice long walk.',
+    'One more thing about those Eagles. On Thanksgiving, they beat Dallas by one point. That took a life from Robin, and it took me out of this league entirely. So Karin, Robin, beat them by 17. Beat them by 40. I’m the commissioner, so I’m completely neutral.',
+    'But the biggest event this week isn’t a football game. It’s Eli’s birthday, and he’s turning 18. In Judaism, 18 is a lucky number, because the letters in chai, the Hebrew word for “life,” add up to 18. So Eli, who ran out of lives last week, is getting one for his birthday. It doesn’t count. The crow checked. But 18 is also exactly how many times this family has picked against Miami and won, so I’m not ruling anything out. Eli, your sister plays at noon and your dad plays at 3:25, so you’ll be spending your birthday weekend watching your family try to hang on to theirs. That’s seven family birthdays since November 19, and you’re the only one who gets a bonus life. Happy birthday, Eli. L’chaim!',
+    'The final board: two on the 49ers, and one each on the Chiefs, the Vikings, the Bills and the Bears. Every one of you took a favorite. Meesh plays Saturday night, Orit and Jordan play Sunday at noon, and Karin, Robin and Sharky all sweat it out at 3:25. Five of you are on your last life. The sixth is Karin, who has two and can’t be knocked out this week no matter what happens. Zoey never doubted it. Happy New Year, everyone. Be safe tonight, and leave the crow some champagne.',
   ],
   callout:
-    'Text me your week 17 pick, with the spread, between 7:00 PM Tuesday and 6:45 PM Thursday, New Year’s Eve. The site locks at 7:10 PM Thursday. No reminders. A missed pick costs a life.',
+    'Your week 17 pick locked at 7:10 PM Thursday. For week 18, the window opens Tuesday at 7:00 PM. Text me your team and the spread, and I’ll post the deadline with the recap. No reminders, and a missed pick costs a life.',
 }
 
 export const NOTES: Record<number, LeagueNote> = {
@@ -294,5 +292,5 @@ export const NOTES: Record<number, LeagueNote> = {
   14: WEEK_14_PICKS,
   15: WEEK_15_PICKS,
   16: WEEK_16_PICKS,
-  17: WEEK_17,
+  17: WEEK_17_PICKS,
 }
